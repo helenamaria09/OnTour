@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnTour App Concept</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Ícones para os microfones, setas e utilitários -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- TELA 1: MAPA (Atualizada conforme a imagem) -->
+        <div class="phone-screen">
+            <div class="status-bar">
+                <span>9:41</span>
+                <div class="status-icons">
+                    <i class="fas fa-signal"></i>
+                    <i class="fas fa-wifi"></i>
+                    <i class="fas fa-battery-full"></i>
+                </div>
+            </div>
+            
+            <header class="app-header">
+                <i class="fas fa-bars icon-menu"></i>
+                <h1 class="logo">OnTour</h1>
+                <i class="fas fa-bell icon-notification"></i>
+            </header>
+
+            <nav class="sub-nav">
+                <span>Rede SQ</span>
+                <span class="active">Mapa</span>
+                <span>Amigos</span>
+            </nav>
+
+            <div class="screen-content map-bg">
+                <!-- Barra de Busca -->
+                <div class="search-bar">
+                    <i class="fas fa-map-marker-alt text-orange"></i>
+                    <div class="search-text">
+                        <strong>Local do Concerto</strong>
+                        <small>Localizar o at 11:30 pm</small>
+                    </div>
+                    <button class="filter-btn"><i class="fas fa-filter"></i></button>
+                </div>
+
+                <!-- Pinos de Microfone (Locais do Concerto) -->
+                <div class="map-pin pin-top-left">
+                    <div class="pin-circle"><i class="fas fa-microphone"></i></div>
+                    <p>Local do Concerto</p>
+                </div>
+
+                <div class="map-pin pin-top-right">
+                    <div class="pin-circle"><i class="fas fa-microphone"></i></div>
+                    <p>Local do Concerto</p>
+                </div>
+
+                <div class="map-pin pin-bottom-left">
+                    <div class="pin-circle"><i class="fas fa-microphone"></i></div>
+                    <p>Local do Concerto</p>
+                </div>
+
+                <div class="map-pin pin-bottom-right">
+                    <div class="pin-circle"><i class="fas fa-microphone"></i></div>
+                    <p>Party Room</p>
+                </div>
+
+                <!-- Pino de Amigos Centralizado (Antigos) -->
+                <div class="map-user-pin">
+                    <div class="avatar-group">
+                        <img class="avatar-main" src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100" alt="User">
+                        <div class="avatar-stacked">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50" alt="Amigo 1">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50" alt="Amigo 2">
+                        </div>
+                    </div>
+                    <span>Antigos</span>
+                </div>
+
+                <!-- Botão Inferior fixo na tela do mapa -->
+                <button class="main-btn bottom-btn">Ver Bilhete</button>
+            </div>
+        </div>
+
+        <!-- TELA 2: BILHETES -->
+        <div class="phone-screen">
+            <div class="status-bar">
+                <span>9:41</span>
+                <div class="status-icons">
+                    <i class="fas fa-signal"></i>
+                    <i class="fas fa-wifi"></i>
+                    <i class="fas fa-battery-full"></i>
+                </div>
+            </div>
+            
+            <header class="app-header">
+                <i class="fas fa-bars icon-menu"></i>
+                <h1 class="logo">OnTour</h1>
+                <i class="fas fa-bell icon-notification"></i>
+            </header>
+
+            <nav class="sub-nav">
+                <span>Rede SG</span>
+                <span class="active">Bilhetes</span>
+                <span>Amigos</span>
+            </nav>
+
+            <div class="screen-content ticket-screen">
+                <!-- Card 1 -->
+                <div class="ticket-card">
+                    <div class="ticket-header">
+                        <div>
+                            <h3>Anitta - Baile da Anitta</h3>
+                            <h2>Baile da Anitta</h2>
+                        </div>
+                        <div class="qr-code">
+                            <i class="fas fa-qrcode"></i>
+                        </div>
+                    </div>
+                    <div class="ticket-icon-bg">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <button class="main-btn">Ver Bilhete</button>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="ticket-card">
+                    <div class="ticket-header">
+                        <div>
+                            <h3>Alok - Tour Mundial</h3>
+                            <h2>Tour Mundial</h2>
+                        </div>
+                        <div class="qr-code">
+                            <i class="fas fa-qrcode"></i>
+                        </div>
+                    </div>
+                    <div class="ticket-icon-bg">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <button class="main-btn">Ver Bilhete</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- TELA 3: PERFIL -->
+        <div class="phone-screen">
+            <div class="status-bar">
+                <span>9:41</span>
+                <div class="status-icons">
+                    <i class="fas fa-signal"></i>
+                    <i class="fas fa-wifi"></i>
+                    <i class="fas fa-battery-full"></i>
+                </div>
+            </div>
+            
+            <header class="app-header">
+                <h1 class="logo center-logo">OnTour</h1>
+                <i class="fas fa-bell icon-notification"></i>
+            </header>
+
+            <nav class="sub-nav">
+                <span class="active">Perfil</span>
+                <span>Configurações</span>
+            </nav>
+
+            <div class="screen-content profile-screen">
+                <div class="profile-header">
+                    <div class="avatar-container">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150" alt="João Silva">
+                    </div>
+                    <h2>João Silva</h2>
+                </div>
+
+                <ul class="menu-list">
+                    <li>
+                        <div class="menu-item-left">
+                            <i class="fas fa-user"></i>
+                            <span>Meus Dados</span>
+                        </div>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </li>
+                    <li>
+                        <div class="menu-item-left">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Formas de Pagamento</span>
+                        </div>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </li>
+                    <li>
+                        <div class="menu-item-left">
+                            <i class="fas fa-bell"></i>
+                            <span>Notificações</span>
+                        </div>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </li>
+                    <li>
+                        <div class="menu-item-left">
+                            <i class="fas fa-lock"></i>
+                            <span>Privacidade</span>
+                        </div>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </li>
+                    <li>
+                        <div class="menu-item-left">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Ajuda & Suporte</span>
+                        </div>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
